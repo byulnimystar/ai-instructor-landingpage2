@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 강사 양성 및 자격증 과정 - 2025년 겨울</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* 기본 폰트 설정 및 강조 색상 정의 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Nanum+Gothic:wght@400;700;800&display=swap');
+        body {
+            font-family: 'Nanum Gothic', 'Inter', sans-serif;
+            background-color: #fcfcfc;
+        }
+        /* Custom class for deep navy/purple background (남색) */
+        .bg-deep-navy {
+            background-color: #1a1e3a; /* Deep Navy Blue */
+        }
+        /* Custom class for vibrant pink/purple (보라/핑크) */
+        .text-vibrant-fuchsia {
+            color: #d946ef; /* Fuchsia 600 */
+        }
+        .bg-vibrant-fuchsia {
+            background-color: #d946ef; /* Fuchsia 600 */
+        }
+        .hover\:bg-vibrant-fuchsia-dark:hover {
+            background-color: #c026d3; /* Fuchsia 700 */
+        }
+        /* Custom class for yellow accent */
+        .text-yellow-accent {
+            color: #facc15; /* Yellow 400 */
+        }
+        /* Gradient for Hero section to add depth */
+        .hero-gradient {
+            background: linear-gradient(180deg, #1a1e3a 0%, #1a1e3a 70%, rgba(26, 30, 58, 0.9) 100%);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- 헤더 / 네비게이션 바 (남색/보라/핑크) -->
+    <header class="sticky top-0 z-50 bg-deep-navy text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- 로고 -->
+            <div class="text-2xl font-extrabold text-vibrant-fuchsia">
+                AI Instructor
+            </div>
+
+            <!-- 데스크톱 네비게이션 -->
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#program" class="hover:text-vibrant-fuchsia transition duration-150 font-medium">과정 소개</a>
+                <a href="#curriculum" class="hover:text-vibrant-fuchsia transition duration-150 font-medium">커리큘럼</a>
+                <a href="#certificate" class="hover:text-vibrant-fuchsia transition duration-150 font-medium">자격증</a>
+                <a href="https://forms.gle/FPm1w9rzLDtRZzqD6" target="_blank" class="text-deep-navy bg-yellow-accent hover:bg-yellow-300 px-4 py-2 rounded-lg shadow-md transition duration-150 font-bold">지금 신청하기</a>
+            </nav>
+            
+            <!-- 모바일 햄버거 메뉴 아이콘 (기능만 표시) -->
+            <button class="md:hidden p-2 rounded-lg text-white hover:bg-slate-700 transition duration-150" aria-label="메뉴 열기">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 히어로 섹션 (보라/핑크/옐로 강조) -->
+    <main>
+        <section class="relative pt-20 pb-28 sm:pt-32 sm:pb-40 lg:pt-40 lg:pb-52 bg-deep-navy text-white overflow-hidden hero-gradient">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                
+                <p class="text-lg font-semibold text-yellow-accent uppercase tracking-wider mb-3">
+                    2025년 12월 - 2026년 2월 과정 | 13주 완성 (20차시)
+                </p>
+
+                <!-- 메인 헤드라인 -->
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-snug">
+                    <span class="block">미래 교육을 이끌</span>
+                    <span class="block text-vibrant-fuchsia mt-2">AI 강사 양성 및 자격증 과정</span>
+                </h1>
+                
+                <!-- 서브 텍스트 -->
+                <p class="mt-8 text-xl text-slate-300 max-w-3xl mx-auto">
+                    AI 지식과 교육 역량을 결합하여, 4차 산업혁명 시대를 대비하는 전문 강사로 도약하세요. 실무 중심의 압축 교육으로 즉시 활용 가능한 역량을 습득합니다.
+                </p>
+                
+                <!-- 주요 CTA 버튼 (Google Form Link) -->
+                <div class="mt-12 flex justify-center">
+                    <a href="https://forms.gle/FPm1w9rzLDtRZzqD6" target="_blank" class="inline-flex items-center justify-center px-10 py-4 border border-transparent text-lg font-bold rounded-xl shadow-2xl text-deep-navy bg-yellow-accent hover:bg-yellow-300 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-yellow-500 focus:ring-offset-deep-navy">
+                        <i data-lucide="send" class="w-5 h-5 mr-3"></i>
+                        지금 바로 수강 신청하기
+                    </a>
+                </div>
+                
+                <!-- 혜택 강조 -->
+                <div class="mt-16 flex flex-wrap justify-center gap-6">
+                    <span class="px-4 py-2 bg-fuchsia-800/50 text-white rounded-full text-sm font-medium shadow-md">
+                        <i data-lucide="graduation-cap" class="w-4 h-4 inline mr-2"></i>공식 자격증 취득 기회
+                    </span>
+                    <span class="px-4 py-2 bg-fuchsia-800/50 text-white rounded-full text-sm font-medium shadow-md">
+                        <i data-lucide="laptop" class="w-4 h-4 inline mr-2"></i>실습 중심의 커리큘럼
+                    </span>
+                    <span class="px-4 py-2 bg-fuchsia-800/50 text-white rounded-full text-sm font-medium shadow-md">
+                        <i data-lucide="users" class="w-4 h-4 inline mr-2"></i>전문가 네트워킹
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 프로그램 소개 섹션 (보라 강조) -->
+        <section id="program" class="py-20 sm:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-base text-vibrant-fuchsia font-semibold tracking-wide uppercase">프로그램 개요</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        AI 교육 시장을 선도하는 당신의 첫걸음
+                    </p>
+                </div>
+
+                <div class="mt-16 grid gap-12 lg:grid-cols-3 lg:gap-10">
+                    <!-- Feature Card 1: 전문성 -->
+                    <div class="flex flex-col bg-white p-8 rounded-2xl shadow-xl border-t-4 border-vibrant-fuchsia transition duration-300 hover:shadow-2xl">
+                        <div class="flex-shrink-0">
+                            <i data-lucide="cpu" class="h-10 w-10 text-vibrant-fuchsia bg-fuchsia-100 p-2 rounded-xl"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-bold text-gray-900">심층적인 AI 지식</h3>
+                        <p class="mt-4 text-base text-gray-600">
+                            머신러닝, 딥러닝, 데이터 분석 등 AI 핵심 기술에 대한 이론 및 실습 교육을 진행합니다.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 2: 교육 역량 -->
+                    <div class="flex flex-col bg-white p-8 rounded-2xl shadow-xl border-t-4 border-vibrant-fuchsia transition duration-300 hover:shadow-2xl">
+                        <div class="flex-shrink-0">
+                            <i data-lucide="megaphone" class="h-10 w-10 text-vibrant-fuchsia bg-fuchsia-100 p-2 rounded-xl"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-bold text-gray-900">효과적인 강의 기법</h3>
+                        <p class="mt-4 text-base text-gray-600">
+                            AI 교육을 위한 특화된 교수법과 교육 콘텐츠 개발 노하우를 전수합니다.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 3: 인증 -->
+                    <div class="flex flex-col bg-white p-8 rounded-2xl shadow-xl border-t-4 border-vibrant-fuchsia transition duration-300 hover:shadow-2xl">
+                        <div class="flex-shrink-0">
+                            <i data-lucide="award" class="h-10 w-10 text-vibrant-fuchsia bg-fuchsia-100 p-2 rounded-xl"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-bold text-gray-900">공신력 있는 자격 인증</h3>
+                        <p class="mt-4 text-base text-gray-600">
+                            협회 공식 AI 강사 자격증 취득을 통해 전문성을 대외적으로 인정받을 수 있습니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Lucide 아이콘 초기화 (페이지 로드 후 실행) -->
+            <script>
+                // Lucide 아이콘을 HTML에 렌더링
+                lucide.createIcons();
+            </script>
+        </section>
+
+        <!-- 커리큘럼 섹션 (남색 배경) -->
+        <section id="curriculum" class="py-20 sm:py-28 bg-deep-navy text-white">
+             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-base text-yellow-accent font-semibold tracking-wide uppercase">핵심 커리큘럼</h2>
+                <p class="mt-2 text-3xl font-extrabold sm:text-4xl">
+                    13주 완성, 20차시의 실무중심의 압축 교육
+                </p>
+                <div class="mt-12 space-y-8 text-left">
+                    
+                    <!-- Module 1: AI/데이터 사이언스 기본 (1-3주차, 5차시) -->
+                    <div class="flex items-start space-x-4 bg-slate-800 p-6 rounded-xl shadow-lg">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-vibrant-fuchsia text-white rounded-full text-lg font-bold shadow-xl">1</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">AI/데이터 사이언스 기본 (1-3주차)</h3>
+                            <p class="mt-1 text-slate-300">Python 필수 문법, 통계 및 데이터 처리, 기초 머신러닝 모델링 (5차시)</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 2: 심화 머신러닝과 실무 적용 (4-6주차, 5차시) -->
+                    <div class="flex items-start space-x-4 bg-slate-800 p-6 rounded-xl shadow-lg">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-vibrant-fuchsia text-white rounded-full text-lg font-bold shadow-xl">2</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">심화 머신러닝과 실무 적용 (4-6주차)</h3>
+                            <p class="mt-1 text-slate-300">Scikit-learn을 활용한 분류/회귀/군집, 성능 최적화 기법 및 실무 데이터 분석 (5차시)</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 3: 딥러닝 & 생성형 AI 트렌드 (7-9주차, 4차시) -->
+                    <div class="flex items-start space-x-4 bg-slate-800 p-6 rounded-xl shadow-lg">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-vibrant-fuchsia text-white rounded-full text-lg font-bold shadow-xl">3</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">딥러닝 & 생성형 AI 트렌드 (7-9주차)</h3>
+                            <p class="mt-1 text-slate-300">신경망 기초, CNN/RNN, LLM 및 프롬프트 엔지니어링 실습 (4차시)</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 4: AI 강사 교수법 및 콘텐츠 개발 (10-11주차, 3차시) -->
+                    <div class="flex items-start space-x-4 bg-slate-800 p-6 rounded-xl shadow-lg">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-vibrant-fuchsia text-white rounded-full text-lg font-bold shadow-xl">4</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">AI 강사 교수법 및 콘텐츠 개발 (10-11주차)</h3>
+                            <p class="mt-1 text-slate-300">AI 교육 과정 설계, 효과적인 전달 기법, 강의 시연 및 피드백 (3차시)</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 5: 자격 시험 및 최종 프로젝트 (12-13주차, 3차시) -->
+                    <div class="flex items-start space-x-4 bg-slate-800 p-6 rounded-xl shadow-lg">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-vibrant-fuchsia text-white rounded-full text-lg font-bold shadow-xl">5</div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">자격 시험 및 최종 프로젝트 (12-13주차)</h3>
+                            <p class="mt-1 text-slate-300">자격증 모의고사, 포트폴리오 프로젝트 완성, 최종 강사 인증 평가 (3차시)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 자격증 정보 섹션 -->
+        <section id="certificate" class="py-20 sm:py-28 bg-fuchsia-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:flex lg:items-center lg:justify-between">
+                    <div class="lg:w-1/2">
+                        <h2 class="text-base text-vibrant-fuchsia font-semibold tracking-wide uppercase">자격증 인증</h2>
+                        <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl lg:text-5xl">
+                            공식 협회 인증, 믿을 수 있는 전문성
+                        </p>
+                        <p class="mt-6 text-lg text-gray-600">
+                            본 과정은 [협회명]에서 공식 인증하는 AI 강사 자격증 취득을 목표로 합니다. 취득자는 전문 강사로서 활동할 수 있는 공신력을 확보하게 되며, 다양한 교육 기관에서 강사로 활동할 수 있는 기회를 얻게 됩니다.
+                        </p>
+                        <ul class="mt-8 space-y-4 text-gray-700">
+                            <li class="flex items-start"><i data-lucide="star" class="w-6 h-6 text-vibrant-fuchsia mr-3 mt-1 flex-shrink-0"></i> **공신력 강화:** 협회 공식 인증을 통한 커리어 업그레이드</li>
+                            <li class="flex items-start"><i data-lucide="globe" class="w-6 h-6 text-vibrant-fuchsia mr-3 mt-1 flex-shrink-0"></i> **취업/활동 지원:** 수료생을 위한 강사 풀 등록 및 교육 파견 기회 제공</li>
+                            <li class="flex items-start"><i data-lucide="calendar-check" class="w-6 h-6 text-vibrant-fuchsia mr-3 mt-1 flex-shrink-0"></i> **시험 응시 자격:** 과정 수료 시 자격 시험 응시 자격 자동 부여</li>
+                        </ul>
+                    </div>
+                    <div class="mt-12 lg:mt-0 lg:w-5/12">
+                        <!-- Placeholder for a certificate badge/image -->
+                        <div class="p-8 bg-white rounded-3xl shadow-2xl border-4 border-vibrant-fuchsia/50 text-center">
+                            <i data-lucide="award" class="w-20 h-20 text-vibrant-fuchsia mx-auto mb-4"></i>
+                            <p class="text-2xl font-bold text-gray-900">AI 강사 자격증</p>
+                            <p class="text-sm text-gray-500 mt-1">[협회명] 공식 인증</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 최종 CTA (문의 섹션) -->
+        <section id="apply" class="py-20 sm:py-28 bg-vibrant-fuchsia">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                    2025년 마지막 기회! 당신의 커리어를 재정비하세요.
+                </h2>
+                <p class="mt-4 text-lg text-fuchsia-100">
+                    마감 임박! 과정에 대한 자세한 정보 확인 및 등록을 지금 바로 진행하세요.
+                </p>
+                <!-- Google Form Link -->
+                <a href="https://forms.gle/FPm1w9rzLDtRZzqD6" target="_blank" class="mt-8 inline-flex items-center justify-center px-10 py-4 border border-transparent text-lg font-bold rounded-xl shadow-xl text-deep-navy bg-yellow-accent hover:bg-yellow-300 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-offset-vibrant-fuchsia focus:ring-yellow-500">
+                    <i data-lucide="log-in" class="w-5 h-5 mr-3"></i>
+                    온라인 신청서 작성 (Google Form)
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 (남색 배경) -->
+    <footer class="bg-deep-navy text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- 회사 정보 -->
+                <div>
+                    <h3 class="text-lg font-bold text-yellow-accent mb-4">AI Instructor</h3>
+                    <p class="text-sm text-slate-400">
+                        AI 교육 전문가 양성<br>공식 협회 인증 과정.
+                    </p>
+                </div>
+
+                <!-- 제품 링크 -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">과정 정보</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#program" class="text-sm text-slate-400 hover:text-vibrant-fuchsia transition duration-150">과정 소개</a></li>
+                        <li><a href="#curriculum" class="text-sm text-slate-400 hover:text-vibrant-fuchsia transition duration-150">커리큘럼</a></li>
+                        <li><a href="#certificate" class="text-sm text-slate-400 hover:text-vibrant-fuchsia transition duration-150">자격 인증</a></li>
+                    </ul>
+                </div>
+
+                <!-- 리소스 링크 -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">문의</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-vibrant-fuchsia transition duration-150">자주 묻는 질문</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-vibrant-fuchsia transition duration-150">협회 소개</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-vibrant-fuchsia transition duration-150">운영 정책</a></li>
+                    </ul>
+                </div>
+
+                <!-- 연락처 -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">연락처</h3>
+                    <p class="text-sm text-slate-400">
+                        기간: 2025.12 - 2026.02
+                    </p>
+                    <p class="text-sm text-slate-400 mt-1">
+                        이메일: contact@instructor-ai.org
+                    </p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="https://forms.gle/FPm1w9rzLDtRZzqD6" target="_blank" aria-label="신청서 링크" class="text-slate-400 hover:text-yellow-accent"><i data-lucide="link" class="w-6 h-6"></i></a>
+                        <!-- Add other social links if desired -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- 저작권 -->
+            <div class="mt-12 border-t border-slate-700 pt-8">
+                <p class="text-center text-sm text-slate-400">
+                    &copy; 2025 AI Instructor Program. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
